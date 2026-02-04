@@ -1,0 +1,7 @@
+name = "mississippi-news-app"
+compatibility_date = "2024-01-01"
+
+[site]
+bucket = "./"
+
+# Pages Functions are automatically detected in /functions directory
