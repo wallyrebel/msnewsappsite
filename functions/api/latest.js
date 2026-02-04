@@ -20,6 +20,7 @@ const FEED_URLS = [
     'https://prentisssportsms.com/feed',
     'https://msnewsgroup.com/feed',
     'https://sportsmississippi.com/feed',
+    'https://tippahnews.com/feed',
     'https://tippahsports.com/feed',
     'https://newstupelo.com/feed',
     'https://unionnewsms.com/feed',
